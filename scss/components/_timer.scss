@@ -1,0 +1,27 @@
+@use "sass:color";
+@use "../../scss/variables" as *;
+
+.#{$prefix}-timer {
+  padding: 0.2em 0.5em;
+  border: 1px solid $color-border;
+  border-radius: 6px;
+  background-color: $input-background;
+  color: $input-text-color;
+  font-size: $timer-font-size;
+  font-weight: $timer-font-weight;
+  min-width: 3em;
+  text-align: start;
+  font-family: $timer-font;
+  width: fit-content;
+  height: 2em;
+
+  &:focus {
+    outline: none;
+  }
+
+  &__title {
+    font-size: $timer-font-size;
+    font-weight: $timer-title-font-weight;
+    color: $timer-title-color;
+  }
+}
